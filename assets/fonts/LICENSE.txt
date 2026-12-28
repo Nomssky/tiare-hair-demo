@@ -1,0 +1,6 @@
+Fonts bundled locally for this demo concept (no CDN requests at runtime):
+
+- Newsreader (normal and italic, weights 300 to 600), Latin subset. Copyright 2020 The Newsreader Project Authors (https://github.com/productiontype/Newsreader). SIL Open Font License 1.1.
+- Manrope (weights 400 to 700), Latin subset. Copyright 2018 The Manrope Project Authors (https://github.com/sharanda/manrope). SIL Open Font License 1.1.
+
+Both were downloaded from Google Fonts (fonts.gstatic.com) and are redistributed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
